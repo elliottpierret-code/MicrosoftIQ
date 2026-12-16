@@ -4,7 +4,7 @@
 
 # My Microsoft IQ
 
-**See your own Microsoft IQ as a 3D sphere and build it yourself in Copilot Chat or Cowork.**
+**See your own Microsoft IQ as a 3D sphere and build it yourself in Copilot Chat (or Cowork).**
 
 One skill reads three months of your Microsoft 365 signals (mail, meetings, Teams chats, files, skills and memories). It turns them into a standalone, interactive HTML app: your customers, people, interactions and topics, drawn as a living sphere.
 
