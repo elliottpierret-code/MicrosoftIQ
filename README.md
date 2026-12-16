@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/microsoft-iq-sphere-banner.svg" alt="Microsoft IQ Sphere" width="100%">
+
 # My Microsoft IQ
 
 **See your own Microsoft IQ as a 3D sphere and build it yourself in Copilot Chat or Cowork.**
