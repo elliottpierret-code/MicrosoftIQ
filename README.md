@@ -64,6 +64,9 @@ Sources:
 
 The output is **one self-contained HTML file**, about 1 to 2 MB. It works offline, has no server and makes no external calls.
 
+<img width="1138" height="664" alt="IQ Sphere" src="https://github.com/user-attachments/assets/36600e72-c3d8-480f-9423-d659d67bd871" />
+
+
 ---
 
 ## Overview of the app
