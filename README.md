@@ -70,17 +70,17 @@ A cover (**Copilot → IQ → Agent 365**) opens a story in 11 chapters around t
 
 | # | Chapter | What you see |
 |---|---|---|
-| 1 | **Same models** | Claude, Copilot and Gemini: everyone has the same brains. |
-| 2 | **My Microsoft IQ** | Your signals in one view: Outlook, Teams and OneDrive tiles, a week-by-week chart, then the key findings. |
+| 1 | **Same models** | Claude, Copilot and Gemini: everyone has the same brains but not the same context interaction |
+| 2 | **My Microsoft IQ** | Your signals in one view: Outlook, Teams and all external tools, a week-by-week chart, then the key findings. |
 | 3 | **Beyond Microsoft 365** | Connected systems with their logos, such as Salesforce, ServiceNow, Jira, Workday, SAP or HubSpot. |
-| 4 | **Context** | The full sphere: customers, people, programmes and topics, linked by real signals. |
-| 5 | **One item** | One customer or programme in depth: who, what, when, and why it matters. |
-| 6 | **Memory** | What you told Copilot and what it remembers. |
-| 7 | **Skills library** | Your Cowork skills, one line each. |
+| 4 | **Context** | The full sphere: customers, people, documents and topics, linked by real signals. |
+| 5 | **One item** | One customer or element in depth: who, what, when, and why it matters. |
+| 6 | **Memory** | What you told Copilot and what it remembers over time. |
+| 7 | **Skills library** | Your Copilot skills, one line each. |
 | 8 | **Copilot and agents** | Four rings: Microsoft Copilot, Autopilot, Copilot Cowork and Copilot Studio. |
 | 9 | **Why it matters** | From context to grounded answers. |
 | 10 | **Connector or Microsoft IQ** | The difference between plugging in a source and having a context layer. |
-| 11 | **Explore** | The sphere in full screen, with a Copilot prompt bar. |
+| 11 | **Explore** | The sphere in full screen, with a Copilot prompt bar to see how it really works. |
 
 **Explore.**
 - The prompt bar offers three suggested prompts, taken from your own questions and top entities.
@@ -108,32 +108,26 @@ All answers are computed locally from the data inside the app. No live Copilot c
 
 ---
 
-## Install it in Copilot Cowork
+## Install it in Copilot
 
 ### Requirements
 
-- A Microsoft 365 account with **Microsoft 365 Copilot** and access to **Copilot Cowork**.
+- A Microsoft 365 account with **Microsoft 365 Copilot** 
 - The skill reads *your own* mail, calendar, Teams chats, files, contacts and profile photos through Microsoft Graph, with your permissions. Nothing is sent, posted or deleted.
 
 ### Option A: let Cowork install it (easiest)
 
 1. Download [`dist/my-microsoft-iq-skill.zip`](dist/my-microsoft-iq-skill.zip), or click **Create your own Sphere** in any My Microsoft IQ app.
 2. Open **Copilot Cowork**, attach the zip and ask:
-   > *Install this skill in my Cowork skills.*
+   > *Install this skill in my Skills.*
 3. Approve the save. The skill lands in your OneDrive under `Documents/Cowork/Skills/my-microsoft-iq/`.
 
 ### Option B: install it by hand
 
-1. Unzip `my-microsoft-iq-skill.zip`.
-2. In **OneDrive**, open `Documents/Cowork/Skills/`, creating it if needed.
-3. Upload the whole `my-microsoft-iq` folder. You should end up with:
-   ```
-   Documents/Cowork/Skills/my-microsoft-iq/SKILL.md
-   Documents/Cowork/Skills/my-microsoft-iq/assets/engine.html
-   Documents/Cowork/Skills/my-microsoft-iq/scripts/...
-   Documents/Cowork/Skills/my-microsoft-iq/references/...
-   ```
-4. Start a **new** Cowork conversation. `my-microsoft-iq` now appears in your skills list.
+1. Select "Plug-ins" in the Copilot App.
+2. In **Plug-ins**, add, download
+3. Upload the whole `my-microsoft-iq.zip` folder. 
+4. Start a **new** conversation. `my-microsoft-iq` now appears in your skills list by using '/'.
 
 > The folder name must stay exactly `my-microsoft-iq`, with `SKILL.md` at its root.
 
@@ -141,7 +135,7 @@ All answers are computed locally from the data inside the app. No live Copilot c
 
 ## Build your own sphere
 
-In a new Cowork conversation, ask one of these:
+In a new Copilot conversation, ask one of these:
 
 > *Make my Microsoft IQ*
 > *Build the Microsoft IQ app with my data*
@@ -191,13 +185,6 @@ my-microsoft-iq/
       ├─ assets/engine.html ← the app, with __MIQ_*__ data slots
       ├─ scripts/           ← collect, photos, digest, draft, build, test
       └─ references/        ← data contract, anonymization, troubleshooting
-```
-
-**Host the demo with GitHub Pages:** go to *Settings → Pages → Deploy from a branch → `main` / root*. The demo is then served at `https://<owner>.github.io/<repo>/demo/`.
-
-**Rebuild the zip after you edit the skill:**
-```bash
-cd skill && zip -r ../dist/my-microsoft-iq-skill.zip my-microsoft-iq -x "*/__pycache__/*"
 ```
 
 ---
