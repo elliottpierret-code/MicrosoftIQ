@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/microsoft-iq-sphere-banner.svg" alt="Microsoft IQ Sphere" width="100%">
+<img width="2172" height="724" alt="Microsoft IQ Sphere avec logo et bouton" src="https://github.com/user-attachments/assets/091a14d1-1d23-4ebf-94cf-eb8ddd4429c1" />
 
 # My Microsoft IQ
 
