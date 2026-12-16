@@ -8,7 +8,7 @@
 
 One skill reads three months of your Microsoft 365 signals (mail, meetings, Teams chats, files, skills and memories). It turns them into a standalone, interactive HTML app: your customers, people, interactions and topics, drawn as a living sphere.
 
-[**▶ Open the anonymized demo**](demo/index.html) · [**⬇ Download the skill**](dist/my-microsoft-iq-skill.zip) · [Install it](#install-it-in-copilot-cowork) · [How it works](docs/how-it-works.md) · [Privacy](docs/privacy-and-anonymization.md)
+[**▶ Open the anonymized demo**](Microsoft%20IQ%20Sample.html) · [**⬇ Download the skill**](my-microsoft-iq-skills.zip) · [Install it](#install-it-in-copilot-cowork) · [How it works](#build-your-own-sphere) · [Privacy](#privacy-and-data)
 
 </div>
 
@@ -58,9 +58,9 @@ Sources:
 
 | | |
 |---|---|
-| **A Copilot skill** (`skill/my-microsoft-iq`) | Collects your signals read-only, drafts and curates the story, fetches profile photos, and builds the app. |
-| **An app engine** (`skill/my-microsoft-iq/assets/engine.html`) | The fixed design: the 3D sphere, 11 chapters, the Explore prompt bar and the Anonymized switch. The skill only fills its data slots. |
-| **A shareable demo** (`demo/index.html`) | A 100% anonymized sphere: fictitious customers and people, no photos, no switch. Use it to show the idea before anyone runs the skill. |
+| **A Copilot skill** ([`my-microsoft-iq-skills.zip`](my-microsoft-iq-skills.zip)) | Collects your signals read-only, drafts and curates the story, fetches profile photos, and builds the app. |
+| **An app engine** | The fixed design: the 3D sphere, 11 chapters, the Explore prompt bar and the Anonymized switch. The skill only fills its data slots. |
+| **A shareable demo** ([`Microsoft IQ Sample.html`](Microsoft%20IQ%20Sample.html)) | A 100% anonymized sphere: fictitious customers and people, no photos, no switch. Use it to show the idea before anyone runs the skill. |
 
 The output is **one self-contained HTML file**, about 1 to 2 MB. It works offline, has no server and makes no external calls.
 
@@ -113,7 +113,7 @@ All answers are computed locally from the data inside the app. No live Copilot c
 
 ---
 
-## Install it in Copilot
+## Install it in Copilot Cowork
 
 ### Requirements
 
@@ -122,7 +122,7 @@ All answers are computed locally from the data inside the app. No live Copilot c
 
 ### Option A: let Cowork install it (easiest)
 
-1. Download [`dist/my-microsoft-iq-skill.zip`](dist/my-microsoft-iq-skill.zip), or click **Create your own Sphere** in any My Microsoft IQ app.
+1. Download [`my-microsoft-iq-skills.zip`](my-microsoft-iq-skills.zip), or click **Create your own Sphere** in any My Microsoft IQ app.
 2. Open **Copilot Cowork**, attach the zip and ask:
    > *Install this skill in my Skills.*
 3. Approve the save. The skill lands in your OneDrive under `Documents/Cowork/Skills/my-microsoft-iq/`.
@@ -159,7 +159,7 @@ The skill then runs eight steps:
 
 **Your app vs. the demo:**
 
-| | Your app (built by the skill) | Shared demo (`demo/`) |
+| | Your app (built by the skill) | [Shared demo (`Microsoft IQ Sample.html`)](Microsoft%20IQ%20Sample.html) |
 |---|---|---|
 | Data | Your real Work IQ | Fictitious |
 | Photos | You and your colleagues | None |
@@ -173,23 +173,12 @@ Re-run the skill any time to refresh the data. The design stays the same.
 ## Repository layout
 
 ```
-my-microsoft-iq/
+MicrosoftIQ/
 ├─ README.md
-├─ CHANGELOG.md
-├─ LICENSE
-├─ demo/
-│  └─ index.html            ← 100% anonymized demo (works with GitHub Pages)
-├─ dist/
-│  └─ my-microsoft-iq-skill.zip   ← the skill, ready to install
-├─ docs/
-│  ├─ how-it-works.md
-│  └─ privacy-and-anonymization.md
-└─ skill/
-   └─ my-microsoft-iq/
-      ├─ SKILL.md           ← instructions Cowork follows
-      ├─ assets/engine.html ← the app, with __MIQ_*__ data slots
-      ├─ scripts/           ← collect, photos, digest, draft, build, test
-      └─ references/        ← data contract, anonymization, troubleshooting
+├─ Microsoft IQ Sample.html       ← 100% anonymized demo
+├─ my-microsoft-iq-skills.zip    ← the skill, ready to install
+└─ assets/
+   └─ microsoft-iq-sphere-banner.svg
 ```
 
 ---
@@ -205,7 +194,7 @@ my-microsoft-iq/
 
 **Never commit a personal app** (`microsoft-iq-<you>.html`), its `entities.json` or `story.json`, or any photo to a public repository. The `.gitignore` blocks the usual names.
 
-Details: [docs/privacy-and-anonymization.md](docs/privacy-and-anonymization.md)
+For the key privacy rules and data handling, see [Privacy and data](#privacy-and-data).
 
 ---
 
@@ -218,10 +207,10 @@ No. Explore answers are built from the data inside the file, so the app works of
 No. The skill reads only the signed-in user's data. Send them the skill instead.
 
 **Can I change the design?**
-Yes: edit `skill/my-microsoft-iq/assets/engine.html` and keep its `__MIQ_*__` slots. Every app built afterwards uses the new design.
+Yes: edit the app engine inside [`my-microsoft-iq-skills.zip`](my-microsoft-iq-skills.zip) and keep its `__MIQ_*__` slots. Every app built afterwards uses the new design.
 
 **Something failed during the build.**
-See [`skill/my-microsoft-iq/references/troubleshooting.md`](skill/my-microsoft-iq/references/troubleshooting.md). Collection is resumable: just ask Cowork to continue.
+Review the skill's instructions and scripts inside [`my-microsoft-iq-skills.zip`](my-microsoft-iq-skills.zip). Collection is resumable: just ask Cowork to continue.
 
 ---
 
