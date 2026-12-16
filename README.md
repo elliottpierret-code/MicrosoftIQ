@@ -56,7 +56,7 @@ Sources:
 
 | | |
 |---|---|
-| **A Copilot Cowork skill** (`skill/my-microsoft-iq`) | Collects your signals read-only, drafts and curates the story, fetches profile photos, and builds the app. |
+| **A Copilot skill** (`skill/my-microsoft-iq`) | Collects your signals read-only, drafts and curates the story, fetches profile photos, and builds the app. |
 | **An app engine** (`skill/my-microsoft-iq/assets/engine.html`) | The fixed design: the 3D sphere, 11 chapters, the Explore prompt bar and the Anonymized switch. The skill only fills its data slots. |
 | **A shareable demo** (`demo/index.html`) | A 100% anonymized sphere: fictitious customers and people, no photos, no switch. Use it to show the idea before anyone runs the skill. |
 
